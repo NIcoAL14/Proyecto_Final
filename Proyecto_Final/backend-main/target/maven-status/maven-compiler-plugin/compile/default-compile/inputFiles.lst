@@ -1,0 +1,6 @@
+/Users/alexandernicolasarenaslynch/JAVA_CURSO_2026.2.0/backend-main/src/main/java/com/eccomerce/backend/BackendApplication.java
+/Users/alexandernicolasarenaslynch/JAVA_CURSO_2026.2.0/backend-main/src/main/java/com/eccomerce/backend/config/CorsConfig.java
+/Users/alexandernicolasarenaslynch/JAVA_CURSO_2026.2.0/backend-main/src/main/java/com/eccomerce/backend/controller/ProductController.java
+/Users/alexandernicolasarenaslynch/JAVA_CURSO_2026.2.0/backend-main/src/main/java/com/eccomerce/backend/model/Product.java
+/Users/alexandernicolasarenaslynch/JAVA_CURSO_2026.2.0/backend-main/src/main/java/com/eccomerce/backend/repository/ProductRepository.java
+/Users/alexandernicolasarenaslynch/JAVA_CURSO_2026.2.0/backend-main/src/main/java/com/eccomerce/backend/service/ProductService.java
